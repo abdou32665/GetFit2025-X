@@ -1,0 +1,36 @@
+12;abdellah;0
+2025001;Karim Benzema;0
+2025001;Karim Benzema;0
+2025001;Karim Benzema;0
+20252026;Abdennour;0
+20252027;Aymane;0
+20252028;Sofiane;0
+20252026;Abdennour;0
+20252027;Aymane;0
+20252028;Sofiane;0
+2025001;Karim Benzema;0
+2025002;Lionel Messi;0
+20252026;Abdennour;0
+20252027;Aymane;0
+20252028;Sofiane;0
+20252026;Abdennour;0
+20252027;Aymane;0
+20252028;Sofiane;0
+20252026;Abdennour;0
+20252027;Aymane;0
+20252028;Sofiane;0
+20252026;Abdennour;0
+20252027;Aymane;0
+20252028;Sofiane;0
+20252026;Abdennour;0
+20252027;Aymane;0
+20252028;Sofiane;0
+20252026;Abdennour;0
+20252027;Aymane;0
+20252026;Abdennour;0
+20252027;Aymane;0
+20252026;Abdennour;0
+20252027;Aymane;0
+20252026;Abdennour;0
+20252027;Aymane;0
+89;amine;0
